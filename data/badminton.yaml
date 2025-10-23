@@ -1,0 +1,9 @@
+path: datasets/badminton
+train: images/train
+val: images/val
+test: images/test
+
+nc: 1  # number of classes (e.g., 'player')
+kpt_shape: [17, 3]  # 17 keypoints, each with (x, y, visibility)
+names:
+  0: player

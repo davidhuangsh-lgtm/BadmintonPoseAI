@@ -1,0 +1,185 @@
+# BadmintonPoseAI
+
+## English
+
+### Project Overview
+BadmintonPoseAI is an advanced AI system designed for badminton player pose analysis and tracking. The system utilizes state-of-the-art computer vision and deep learning techniques to analyze player movements and positions during badminton matches.
+
+### Core Features
+1. **Pose Detection**
+   - Based on YOLOv8 pose detection model
+   - Customized for badminton player movements
+   - Real-time pose analysis capability
+
+2. **Player Tracking**
+   - Integrated DeepSORT tracking algorithm
+   - Unique ID assignment for each player
+   - Continuous tracking through occlusions
+   - Real-time visualization
+
+3. **Model Training**
+   - Custom-trained on badminton-specific datasets
+   - Optimized training parameters
+   - Enhanced model configuration
+
+### Project Structure
+```
+badminton_pose_estimation/
+├── data/
+│ ├── badminton.yaml    # Dataset configuration
+│ └── labels/           # Training labels and annotations
+├── models/
+│ ├── yolov8m-pose.yaml      # Base YOLOv8 pose model config
+│ ├── yolov8m-pose-ela.yaml  # Enhanced learning architecture config
+│ └── ela-model.yaml         # Custom model configuration
+├── scripts/
+│ ├── train.py              # Model training script
+│ ├── inference.py          # Real-time inference
+│ ├── track.py             # Player tracking
+│ └── data_preprocess.py   # Data preprocessing utilities
+├── utils/
+│ ├── visualization.py     # Visualization tools
+│ ├── metrics.py          # Evaluation metrics
+│ └── augmentations.py    # Data augmentation utilities
+├── requirements.txt      # Project dependencies
+└── README.md            # Project documentation
+```
+
+### Technical Details
+- Base Model: YOLOv8
+- Training Parameters:
+  - Epochs: 150
+  - Image Size: 640x640
+  - Optimizer: AdamW
+  - Learning Rate: 0.001
+- Tracking Algorithm: DeepSORT
+
+### Applications
+- Technical movement analysis
+- Match strategy research
+- Training assistance
+- Match statistics
+
+---
+
+## 简体中文
+
+### 项目概述
+BadmintonPoseAI 是一个为羽毛球运动员姿态分析和跟踪设计的AI系统。该系统运用最新的计算机视觉和深度学习技术来分析羽毛球比赛中运动员的动作和位置。
+
+### 核心功能
+1. **姿态检测**
+   - 基于YOLOv8姿态检测模型
+   - 针对羽毛球运动员动作优化
+   - 实时姿态分析能力
+
+2. **球员跟踪**
+   - 集成DeepSORT跟踪算法
+   - 为每个球员分配唯一ID
+   - 遮挡情况下持续跟踪
+   - 实时可视化显示
+
+3. **模型训练**
+   - 针对羽毛球特定数据集训练
+   - 优化的训练参数
+   - 增强的模型配置
+
+### 项目结构
+```
+badminton_pose_estimation/
+├── data/
+│ ├── badminton.yaml    # 数据集配置
+│ └── labels/           # 训练标签和标注
+├── models/
+│ ├── yolov8m-pose.yaml      # 基础YOLOv8姿态模型配置
+│ ├── yolov8m-pose-ela.yaml  # 增强学习架构配置
+│ └── ela-model.yaml         # 自定义模型配置
+├── scripts/
+│ ├── train.py              # 模型训练脚本
+│ ├── inference.py          # 实时推理
+│ ├── track.py             # 球员跟踪
+│ └── data_preprocess.py   # 数据预处理工具
+├── utils/
+│ ├── visualization.py     # 可视化工具
+│ ├── metrics.py          # 评估指标
+│ └── augmentations.py    # 数据增强工具
+├── requirements.txt      # 项目依赖
+└── README.md            # 项目文档
+```
+
+### 技术细节
+- 基础模型：YOLOv8
+- 训练参数：
+  - 训练周期：150
+  - 图像尺寸：640x640
+  - 优化器：AdamW
+  - 学习率：0.001
+- 跟踪算法：DeepSORT
+
+### 应用场景
+- 技术动作分析
+- 比赛策略研究
+- 训练辅助
+- 比赛数据统计
+
+---
+
+## 繁體中文
+
+### 專案概述
+BadmintonPoseAI 是一個為羽毛球運動員姿態分析和追蹤設計的AI系統。該系統運用最新的電腦視覺和深度學習技術來分析羽毛球比賽中運動員的動作和位置。
+
+### 核心功能
+1. **姿態檢測**
+   - 基於YOLOv8姿態檢測模型
+   - 針對羽毛球運動員動作最佳化
+   - 即時姿態分析能力
+
+2. **球員追蹤**
+   - 整合DeepSORT追蹤演算法
+   - 為每個球員分配唯一ID
+   - 遮擋情況下持續追蹤
+   - 即時視覺化顯示
+
+3. **模型訓練**
+   - 針對羽毛球特定數據集訓練
+   - 最佳化的訓練參數
+   - 增強的模型配置
+
+### 專案結構
+```
+badminton_pose_estimation/
+├── data/
+│ ├── badminton.yaml    # 數據集配置
+│ └── labels/           # 訓練標籤和標註
+├── models/
+│ ├── yolov8m-pose.yaml      # 基礎YOLOv8姿態模型配置
+│ ├── yolov8m-pose-ela.yaml  # 增強學習架構配置
+│ └── ela-model.yaml         # 自定義模型配置
+├── scripts/
+│ ├── train.py              # 模型訓練腳本
+│ ├── inference.py          # 即時推理
+│ ├── track.py             # 球員追蹤
+│ └── data_preprocess.py   # 數據預處理工具
+├── utils/
+│ ├── visualization.py     # 視覺化工具
+│ ├── metrics.py          # 評估指標
+│ └── augmentations.py    # 數據增強工具
+├── requirements.txt      # 專案依賴
+└── README.md            # 專案文檔
+```
+
+### 技術細節
+- 基礎模型：YOLOv8
+- 訓練參數：
+  - 訓練週期：150
+  - 圖像尺寸：640x640
+  - 最佳化器：AdamW
+  - 學習率：0.001
+- 追蹤演算法：DeepSORT
+
+### 應用場景
+- 技術動作分析
+- 比賽策略研究
+- 訓練輔助
+- 比賽數據統計

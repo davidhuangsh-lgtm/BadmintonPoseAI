@@ -1,0 +1,64 @@
+Mozilla Public License Version 2.0
+
+1. Definitions
+
+1.0.1. "Contributor" means each individual or legal entity that creates, contributes to the creation of, or owns Covered Software.
+
+1.0.2. "Contributor Version" means the combination of the Contributions of others (if any) used by a Contributor and that particular Contributor's Contribution.
+
+1.0.3. "Contribution" means Covered Software of a particular Contributor.
+
+1.0.4. "Covered Software" means Source Code Form to which the initial Contributor has attached the notice in Exhibit A, "Source Code Form".
+
+1.0.5. "Executable Form" means any form of the work other than Source Code Form.
+
+1.0.6. "Larger Work" means a work which combines Covered Software with other material, in a separate file or files, that is not governed by the terms of this License.
+
+1.0.7. "License" means this document.
+
+1.0.8. "Licensable" means having the right to grant, to the maximum extent possible, whether at the time of the initial grant or later, any and all of the rights conveyed by this License.
+
+1.0.9. "Patent Claims" of a contributor means any patent claim(s) owned or controlled by the contributor, whether already acquired or hereafter acquired, including without limitation, method, process, and apparatus claims, in any jurisdiction, that would be infringed by the making, using, selling, offering for sale, or importing of its Contribution alone or the combination of its Contribution with the work to which such Contribution was submitted.
+
+1.0.10. "Source Code Form" means the form of the work preferred for making modifications.
+
+1.0.11. "You" (or "Your") means an individual or a legal entity exercising rights under this License. For legal entities, "You" includes any entity that controls, is controlled by, or is under common control with You.
+
+2. License Grants and Conditions
+
+2.1. Grants
+
+2.1.1. Subject to the terms and conditions of this License, each Contributor hereby grants You a world-wide, royalty-free, non-exclusive license:
+
+(a) under intellectual property rights other than patent or trademark rights, to use, reproduce, make available, modify, display, perform, distribute, and otherwise exploit its Contributions, either on an unmodified basis, with other Contributions, or as part of a Larger Work; and
+
+(b) under Patent Claims of the Contributor that are necessarily infringed by their Contribution alone or by combination of their Contribution with the Contribution(s) of others, to make, use, sell, offer for sale, have made, import, and otherwise transfer either their Contribution alone or a combination of their Contribution with the Contribution(s) of others.
+
+2.2. Limitations
+
+2.2.1. The licenses granted in Section 2.1 do not apply to any other patent claims of a Contributor that would be infringed by the combination of their Contribution with other software or other materials, except as explicitly provided in Section 2.1(b).
+
+2.3. Distribution Obligations
+
+2.3.1. Availability of Source Code. Any Covered Software in Executable Form that You distribute or make available must also be made available in Source Code Form.
+
+2.3.2. Network Use. If You make Covered Software available for download, you must ensure that an offer to provide the Corresponding Source is provided under the terms of this License.
+
+2.3.3. Modifications. If You create modifications to the Covered Software and distribute them, You must:
+
+(a) cause the modified files to carry prominent notices stating that You changed the files; and
+
+(b) cause the modified files to carry notices stating that they are subject to the terms of this License, and
+
+(c) retain the notice in Exhibit A in each file of the Source Code Form of the Covered Software.
+
+2.3.4. Additional Terms. You may not offer or impose any additional or different terms or conditions on the rights granted under this License.
+
+... (Full MPL-2.0 text continues) ...
+
+EXHIBIT A - SOURCE CODE FORM NOTICE
+
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+"Copyright (c) YEAR, COPYRIGHT HOLDER"

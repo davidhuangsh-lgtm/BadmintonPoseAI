@@ -1,0 +1,22 @@
+# Efficient Local Attention (ELA) Module Definition
+# For integration into YOLOv8 backbone
+
+type: module
+name: ELA
+description: >
+  Lightweight attention module using 1D convolution and Group Normalization (GN)
+  to capture horizontal and vertical dependencies for enhanced local sensitivity.
+
+parameters:
+  channels: 512
+  kernel_size: 7
+  gn_groups: 16
+
+architecture:
+  - [input, H_Pool, [1, None]]    # Horizontal strip pooling
+  - [input, W_Pool, [None, 1]]    # Vertical strip pooling
+  - [H_Pool, Conv1D, [kernel_size, 1]]
+  - [W_Pool, Conv1D, [1, kernel_size]]
+  - [Conv1D, GroupNorm, [gn_groups]]
+  - [GroupNorm, Sigmoid, []]
+  - [input, Multiply, [Sigmoid]]  # Apply attention map to input
